@@ -55,7 +55,9 @@ function textAnalyer(text) {
     top5Words: top5
   };
 }
+ // Füge diesen Kommentar hinzu zum Testing!
 
 exampleText = "I love to code at techlabs. I am also prepared with an macbook, an apple and a notepad." // Great sentence i know haha
+
 
 console.log(textAnalyer(exampleText))
